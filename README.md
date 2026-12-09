@@ -10,5 +10,18 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 ## String
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/babitha5327/leetcode-75-java/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/babitha5327/leetcode-75-java/tree/master/1768-merge-strings-alternately) |
+## Math
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/babitha5327/leetcode-75-java/tree/master/1071-greatest-common-divisor-of-strings) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/babitha5327/leetcode-75-java/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/babitha5327/leetcode-75-java/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
