@@ -15,6 +15,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/babitha5327/leetcode-75-java/tree/master/0007-reverse-integer) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/babitha5327/leetcode-75-java/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Euclidean Algorithm
 |  |
