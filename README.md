@@ -8,12 +8,14 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/babitha5327/leetcode-75-java/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/babitha5327/leetcode-75-java/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/babitha5327/leetcode-75-java/tree/master/0392-is-subsequence) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/babitha5327/leetcode-75-java/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/babitha5327/leetcode-75-java/tree/master/1768-merge-strings-alternately) |
 ## Math
@@ -38,4 +40,8 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [0605-can-place-flowers](https://github.com/babitha5327/leetcode-75-java/tree/master/0605-can-place-flowers) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/babitha5327/leetcode-75-java/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
