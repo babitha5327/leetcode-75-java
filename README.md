@@ -7,6 +7,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0151-reverse-words-in-a-string) |
+| [0283-move-zeroes](https://github.com/babitha5327/leetcode-75-java/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/babitha5327/leetcode-75-java/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/babitha5327/leetcode-75-java/tree/master/1768-merge-strings-alternately) |
@@ -35,6 +36,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/babitha5327/leetcode-75-java/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/babitha5327/leetcode-75-java/tree/master/0283-move-zeroes) |
 | [0605-can-place-flowers](https://github.com/babitha5327/leetcode-75-java/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/babitha5327/leetcode-75-java/tree/master/0724-find-pivot-index) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/babitha5327/leetcode-75-java/tree/master/1431-kids-with-the-greatest-number-of-candies) |
