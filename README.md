@@ -40,6 +40,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 | [0605-can-place-flowers](https://github.com/babitha5327/leetcode-75-java/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/babitha5327/leetcode-75-java/tree/master/0724-find-pivot-index) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/babitha5327/leetcode-75-java/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1672-richest-customer-wealth](https://github.com/babitha5327/leetcode-75-java/tree/master/1672-richest-customer-wealth) |
 ## Greedy
 |  |
 | ------- |
@@ -53,4 +54,8 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/babitha5327/leetcode-75-java/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/babitha5327/leetcode-75-java/tree/master/0724-find-pivot-index) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/babitha5327/leetcode-75-java/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
