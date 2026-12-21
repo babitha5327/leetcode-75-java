@@ -6,6 +6,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/babitha5327/leetcode-75-java/tree/master/0011-container-with-most-water) |
 | [0151-reverse-words-in-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/babitha5327/leetcode-75-java/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0345-reverse-vowels-of-a-string) |
@@ -35,6 +36,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/babitha5327/leetcode-75-java/tree/master/0011-container-with-most-water) |
 | [0238-product-of-array-except-self](https://github.com/babitha5327/leetcode-75-java/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/babitha5327/leetcode-75-java/tree/master/0283-move-zeroes) |
 | [0605-can-place-flowers](https://github.com/babitha5327/leetcode-75-java/tree/master/0605-can-place-flowers) |
@@ -44,6 +46,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/babitha5327/leetcode-75-java/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/babitha5327/leetcode-75-java/tree/master/0605-can-place-flowers) |
 ## Dynamic Programming
 |  |
