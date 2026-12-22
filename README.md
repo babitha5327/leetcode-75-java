@@ -61,4 +61,12 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/babitha5327/leetcode-75-java/tree/master/1672-richest-customer-wealth) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/babitha5327/leetcode-75-java/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/babitha5327/leetcode-75-java/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
