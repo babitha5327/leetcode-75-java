@@ -38,6 +38,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 | ------- |
 | [0011-container-with-most-water](https://github.com/babitha5327/leetcode-75-java/tree/master/0011-container-with-most-water) |
 | [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/babitha5327/leetcode-75-java/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/babitha5327/leetcode-75-java/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/babitha5327/leetcode-75-java/tree/master/0283-move-zeroes) |
 | [0605-can-place-flowers](https://github.com/babitha5327/leetcode-75-java/tree/master/0605-can-place-flowers) |
@@ -74,6 +75,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/babitha5327/leetcode-75-java/tree/master/0229-majority-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -82,12 +84,15 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/babitha5327/leetcode-75-java/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/babitha5327/leetcode-75-java/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/babitha5327/leetcode-75-java/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
