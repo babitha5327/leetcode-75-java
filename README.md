@@ -37,6 +37,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/babitha5327/leetcode-75-java/tree/master/0011-container-with-most-water) |
+| [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/babitha5327/leetcode-75-java/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/babitha5327/leetcode-75-java/tree/master/0283-move-zeroes) |
 | [0605-can-place-flowers](https://github.com/babitha5327/leetcode-75-java/tree/master/0605-can-place-flowers) |
@@ -69,4 +70,24 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/babitha5327/leetcode-75-java/tree/master/0206-reverse-linked-list) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
