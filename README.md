@@ -18,12 +18,14 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 | [0151-reverse-words-in-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/babitha5327/leetcode-75-java/tree/master/0392-is-subsequence) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/babitha5327/leetcode-75-java/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/babitha5327/leetcode-75-java/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/babitha5327/leetcode-75-java/tree/master/1768-merge-strings-alternately) |
 ## Math
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/babitha5327/leetcode-75-java/tree/master/0007-reverse-integer) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/babitha5327/leetcode-75-java/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/babitha5327/leetcode-75-java/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/babitha5327/leetcode-75-java/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Euclidean Algorithm
@@ -96,4 +98,8 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 | ------- |
 | [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/babitha5327/leetcode-75-java/tree/master/0229-majority-element-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/babitha5327/leetcode-75-java/tree/master/0405-convert-a-number-to-hexadecimal) |
 <!---LeetCode Topics End-->
