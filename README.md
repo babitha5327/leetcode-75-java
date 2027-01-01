@@ -12,6 +12,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 | [0345-reverse-vowels-of-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/babitha5327/leetcode-75-java/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/babitha5327/leetcode-75-java/tree/master/1768-merge-strings-alternately) |
+| [3722-lexicographically-smallest-string-after-reverse](https://github.com/babitha5327/leetcode-75-java/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 ## String
 |  |
 | ------- |
@@ -102,4 +103,12 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/babitha5327/leetcode-75-java/tree/master/0405-convert-a-number-to-hexadecimal) |
+## Binary Search
+|  |
+| ------- |
+| [3722-lexicographically-smallest-string-after-reverse](https://github.com/babitha5327/leetcode-75-java/tree/master/3722-lexicographically-smallest-string-after-reverse) |
+## Enumeration
+|  |
+| ------- |
+| [3722-lexicographically-smallest-string-after-reverse](https://github.com/babitha5327/leetcode-75-java/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 <!---LeetCode Topics End-->
