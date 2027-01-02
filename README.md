@@ -22,6 +22,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 | [0405-convert-a-number-to-hexadecimal](https://github.com/babitha5327/leetcode-75-java/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/babitha5327/leetcode-75-java/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/babitha5327/leetcode-75-java/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 | ------- |
 | [0169-majority-element](https://github.com/babitha5327/leetcode-75-java/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/babitha5327/leetcode-75-java/tree/master/0229-majority-element-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/babitha5327/leetcode-75-java/tree/master/1796-second-largest-digit-in-a-string) |
 ## Divide and Conquer
 |  |
 | ------- |
