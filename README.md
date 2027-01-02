@@ -45,6 +45,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 | [0229-majority-element-ii](https://github.com/babitha5327/leetcode-75-java/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/babitha5327/leetcode-75-java/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/babitha5327/leetcode-75-java/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/babitha5327/leetcode-75-java/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/babitha5327/leetcode-75-java/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/babitha5327/leetcode-75-java/tree/master/0724-find-pivot-index) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/babitha5327/leetcode-75-java/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -53,6 +54,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/babitha5327/leetcode-75-java/tree/master/0011-container-with-most-water) |
+| [0334-increasing-triplet-subsequence](https://github.com/babitha5327/leetcode-75-java/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/babitha5327/leetcode-75-java/tree/master/0605-can-place-flowers) |
 ## Dynamic Programming
 |  |
@@ -111,4 +113,8 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [3722-lexicographically-smallest-string-after-reverse](https://github.com/babitha5327/leetcode-75-java/tree/master/3722-lexicographically-smallest-string-after-reverse) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/babitha5327/leetcode-75-java/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
