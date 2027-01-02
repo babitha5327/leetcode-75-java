@@ -110,6 +110,7 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/babitha5327/leetcode-75-java/tree/master/0278-first-bad-version) |
 | [3722-lexicographically-smallest-string-after-reverse](https://github.com/babitha5327/leetcode-75-java/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 ## Enumeration
 |  |
@@ -119,4 +120,8 @@ A structured collection of 75 LeetCode problems solved using Java, covering esse
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/babitha5327/leetcode-75-java/tree/master/0334-increasing-triplet-subsequence) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/babitha5327/leetcode-75-java/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
